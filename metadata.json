@@ -1,0 +1,6 @@
+{
+  "name": "PackSync",
+  "description": "All-in-one motorcycle group-riding companion built with Expo React Native, Mapbox, Google Places, Supabase, and LiveKit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
